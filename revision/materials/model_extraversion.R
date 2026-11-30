@@ -1,6 +1,5 @@
 # Hierarchical model for extraversion (Figure 1 of the commentary)
 # lavaan syntax + check on simulated data that the models are identified and run.
-# The simulated data are a technical check only, not evidence about personality.
 
 library(lavaan)
 set.seed(1)

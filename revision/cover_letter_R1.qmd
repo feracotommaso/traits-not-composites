@@ -1,0 +1,27 @@
+---
+title: "Cover Letter"
+subtitle: "The Big Five Need Not Be Simple Composite Scores: A Commentary on Grosz (2026)"
+format:
+  docx: default
+---
+
+Dear Professor Ziegler,
+
+Thank you for the opportunity to revise our commentary, and thank you and both reviewers for the careful and constructive comments. We have rewritten most of the manuscript. The main changes are:
+
+1. The commentary is now organized around the decomposition of domain variance into shared variance, reliable facet-specific variance, and error (E1, E2). Unidimensionality no longer plays a major role in the argument.
+2. Psychometric decomposition, statistical representation, and causal interpretation are kept apart throughout (E3). The domain factor is presented as a causal hypothesis with testable restrictions, not as an established entity.
+3. The section on causal inference is rewritten in conditional form, around an explicit graph, and now also covers the domain as an outcome (E4, R1.4).
+4. Approximate proportionality is defined, its testable content is stated, and the four ways in which the hierarchical model can fail are specified (E5, R1.3, R1.5).
+5. A new section specifies one model for extraversion, with a figure: self- and informant reports, method factors, and an explicit assumption of no direct effects among facets. The lavaan syntax is included in the Supplementary Materials (E2, E5, R1.5).
+6. The position of the target article is now described with quotations and page numbers from the version of record (R1.1, R1.m3, R1.m4).
+7. We rewrote the central-limit argument and removed the blood-glucose and syndrome analogies, the working-memory example, the cross-instrument argument, the "operationalist retreat" framing, and the closing dilemma. We also corrected several citations.
+8. The title follows Reviewer 2's suggestion. The body of the text is down from about 5,400 to about 3,800 words.
+
+We still disagree with Reviewer 1 on four points. First, the dilemma between a domain factor as an entity and as a composite is a false one: the factor can stand for the shared part of many causes, as in the bonds model the reviewer cites (R1.2b, R1.2c). Second, the twin evidence is domain-specific, and for extraversion it retained the hierarchical common-pathway model (R1.2a). Third, by the reviewer's own argument in R1.6f, non-proportional intervention effects do not discriminate between a hierarchical and a composite reading (R1.3). Fourth, the equivalence between latent and composite adjustment holds for factor scores, not for a latent variable estimated within a structural model (R1.4).
+
+Our point-by-point responses are in the accompanying document, *Response to the Editor and Reviewers*, which quotes every comment in full.
+
+Sincerely,
+
+Tommaso Feraco and Enrico Toffalini
